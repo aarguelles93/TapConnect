@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TapConnect</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_history">History</string>
+    <string name="menu_settings">Settings</string>
+    <string name="simple_contact_service_description">TapConnect Simple Contact Sharing</string>
+</resources>
